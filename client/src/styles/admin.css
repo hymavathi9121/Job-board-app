@@ -1,0 +1,38 @@
+/* client/src/styles/admin.css */
+
+body {
+  background: #f4f6f9;
+}
+
+.card {
+  border-radius: 1rem;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+}
+
+.form-control:focus {
+  box-shadow: none;
+  border-color: #0d6efd;
+}
+
+.navbar {
+  border-bottom: 2px solid #eaeaea;
+}
+
+.token-display {
+  word-break: break-all;
+  font-size: 0.85rem;
+  background: #f8f9fa;
+  border: 1px solid #dee2e6;
+  padding: 8px;
+  border-radius: 4px;
+}
+
+.btn-primary, .btn-success {
+  border-radius: 8px;
+}
+
+@media (max-width: 768px) {
+  .row.g-4 {
+    flex-direction: column;
+  }
+}

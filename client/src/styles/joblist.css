@@ -1,0 +1,35 @@
+/* client/src/styles/jobList.css */
+
+.job-search-input {
+  border-radius: 30px;
+  padding: 10px 20px;
+}
+
+.job-card {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.job-title {
+  font-size: 1.2rem;
+  font-weight: bold;
+  color: #0d6efd;
+}
+
+.job-company {
+  font-size: 1rem;
+  font-weight: 500;
+  color: #495057;
+}
+
+.job-location {
+  font-size: 0.9rem;
+  color: #6c757d;
+}
+
+@media (max-width: 768px) {
+  .job-title {
+    font-size: 1rem;
+  }
+}
